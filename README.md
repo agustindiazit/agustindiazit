@@ -1,16 +1,29 @@
-## Hi there 👋
+# ¡Hola! Soy Agustín 👋
 
-<!--
-**agustindiazit/agustindiazit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🖥️ Soporte IT Nivel 1
 
-Here are some ideas to get you started:
+Trabajo en soporte técnico, asistencia a usuarios y resolución de incidentes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Mis intereses
+
+- Infraestructura IT y administración de sistemas.
+- Linux y Windows.
+- Redes y conectividad.
+- Servidores y Cloud Computing.
+- Ciberseguridad.
+- Inteligencia Artificial y automatización.
+
+### 🧰 Herramientas que utilizo
+
+- Windows 
+- Ubuntu / Linux
+- Google Cloud Platform
+- Git y GitHub
+- Visual Studio Code
+- Herramientas de IA para desarrollo y automatización.
+
+### 💡 Proyectos y aprendizaje
+
+Explorando nuevas tecnologías y creando proyectos propios con asistencia de inteligencia artificial.
+
+Actualmente ampliando mis conocimientos en Linux, redes, infraestructura cloud y ciberseguridad.
